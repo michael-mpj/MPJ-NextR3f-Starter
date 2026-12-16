@@ -54,3 +54,4 @@ turbo.log
 # Misc
 *.pem
 .env.*.local
+package-lock.json
